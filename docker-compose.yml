@@ -8,8 +8,6 @@ services:
       - "-c"
       - "gem install jekyll-include-cache && jekyll serve --force_polling"
     volumes:
-      - $PWD:/srv/jekyll
+      - $PWD:/src/site
     ports:
       - 4000:4000
-    environment:
-      - $PWD
