@@ -11,3 +11,5 @@ services:
       - $PWD:/srv/jekyll
     ports:
       - 4000:4000
+    environment:
+      - $PWD
