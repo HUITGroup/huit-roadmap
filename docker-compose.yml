@@ -1,12 +1,12 @@
 version: '3.7'
 services:
   app:
-    image: jekyll/jekyll:pages
+    image: ghcr.io/github/pages-gem:master
     command:
     # 追加プラグインのインストールをする
       - "bash"
       - "-c"
-      - "gem install jekyll-include-cache webrick && jekyll serve --force_polling"
+      - "gem install jekyll-include-cache && jekyll serve --force_polling"
     volumes:
       - $PWD:/srv/jekyll
     ports:
