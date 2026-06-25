@@ -17,7 +17,7 @@ author: takoyarou
 
 ### この分野を学ぶと何が出来るの？
 
-自分の好きなゲームを作って、[unityroom] (https://unityroom.com/) やAndroid、iOSのストア、Steamなどのストア、審査に通ればNintendoのゲーム機やPlaystationのストアで発信できます！
+自分の好きなゲームを作って、[unityroom](https://unityroom.com/) やAndroid、iOSのストア、Steamなどのストア、審査に通ればNintendoのゲーム機やPlaystationのストアで発信できます！
 
 ### どう学んでいけばいいのか？
 
@@ -26,7 +26,7 @@ author: takoyarou
 
 ### 基礎技術
 
-### <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="cs" width="30" height="30"/> [C#]( {{ 'unity/csharp' | relative_url }})
+### <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="60" height="60"/> [C#]( {{ 'unity/csharp' | relative_url }})
 
 C#はMicrosoftが開発したプログラミング言語で、Javaと非常に近い文法で書きます。いろいろな環境で動かせるようにするためのソフトウェアが揃っているので、Unityで作ったゲームは簡単に他の機種へ対応できます。(PCからスマホ、スマホからNintendo Switchなど、何でも)
 
